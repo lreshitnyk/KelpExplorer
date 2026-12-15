@@ -290,8 +290,8 @@ const DataPage = () => {
           url: 'https://doi.org/10.21966/9cbv-ra30',
         },
         {
-          text: 'Direct download .zip (47.5mb)',
-          url: 'https://github.com/HakaiInstitute/kelp-drone-mapping-data/archive/refs/tags/v1.1.zip',
+          text: 'Direct download .zip (47.3mb)',
+          url: 'https://github.com/HakaiInstitute/kelp-drone-mapping-data/archive/refs/tags/v1.2.zip',
         },
       ],
       imageSrc: 'images/drone.jpg',

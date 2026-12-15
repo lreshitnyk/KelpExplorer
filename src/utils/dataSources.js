@@ -87,7 +87,7 @@ export const DATASETS = {
     label: 'Drone',
     popupTitle: 'Drone Survey',
     panelTitle: 'Drone Survey Data',
-    file: 'Drone_kelp_hex_summary20261215-183326.geojson',
+    file: 'Drone_kelp_hex_summary20261215-214615.geojson',
     sourceId: 'drone-hexagons',
     kind: 'species',
     priority: 3,
