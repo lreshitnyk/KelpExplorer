@@ -1,0 +1,808 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -128.148062027984,
+              51.6488704231182
+            ],
+            [
+              -128.150026515051,
+              51.6510451991718
+            ],
+            [
+              -128.15403649297,
+              51.6510741539689
+            ],
+            [
+              -128.156081601139,
+              51.6489283271116
+            ],
+            [
+              -128.154116912849,
+              51.6467536496095
+            ],
+            [
+              -128.150107316714,
+              51.6467246998564
+            ],
+            [
+              -128.148062027984,
+              51.6488704231182
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1,
+        "GRID_ID": "M-11",
+        "MERGE_SRC": "WestBeach_2ndBeach_kelp_annual_monitoring_sites",
+        "Shape_Area_1": 194803.094423242,
+        "siteName": "West_Beach_Second_Beach",
+        "Shape_Length": 2681.86084227068,
+        "Shape_Area": 519063.834241489,
+        "AOI_Area": 194803.094423242,
+        "nKelp_Sum_2015_Nereo": 28919.7332562152,
+        "nKelp_Sum_2015_Macro": 16105.8518486217,
+        "nKelp_Sum_2016_Nereo": 15248.6877046875,
+        "nKelp_Sum_2016_Macro": 5922.32892910368,
+        "nKelp_Sum_2017_Nereo": 16998.6357204374,
+        "nKelp_Sum_2017_Macro": 10730.5171196135,
+        "nKelp_Sum_2018_Nereo": 6355.95487109744,
+        "nKelp_Sum_2018_Macro": 6728.45391038823,
+        "nKelp_Sum_2019_Nereo": 8615.77578807905,
+        "nKelp_Sum_2019_Macro": 6958.93975094734,
+        "nKelp_Sum_2020_Nereo": 3310.93725934071,
+        "nKelp_Sum_2020_Macro": 5821.18459860996,
+        "nKelp_Sum_2021_Nereo": 5719.92289954101,
+        "nKelp_Sum_2021_Macro": 3326.19850615286,
+        "nKelp_Sum_2022_Nereo": 6189.50277882706,
+        "nKelp_Sum_2022_Macro": 5105.75461415334,
+        "nKelp_Sum_2023_Nereo": 7953.70466994773,
+        "nKelp_Sum_2023_Macro": 3770.38086480204,
+        "nKelp_Sum_2024_Nereo": 6931.05333086159,
+        "nKelp_Sum_2024_Macro": 4994.48854559191,
+        "nKelp_Sum_2025_Nereo": 28899.735370207,
+        "nKelp_Sum_2025_Macro": 7816.88919307846,
+        "nKelp_Sum_2026_Nereo": 32068.5907632763,
+        "nKelp_Sum_2026_Macro": 6954.73129899909
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -128.091828927604,
+              51.6636621113219
+            ],
+            [
+              -128.09379134136,
+              51.6658378135508
+            ],
+            [
+              -128.097802564343,
+              51.6658686939731
+            ],
+            [
+              -128.099850990889,
+              51.6637238684248
+            ],
+            [
+              -128.097888375013,
+              51.6615482663971
+            ],
+            [
+              -128.093877533813,
+              51.6615173902741
+            ],
+            [
+              -128.091828927604,
+              51.6636621113219
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 2,
+        "GRID_ID": "V-8",
+        "MERGE_SRC": "Meay_kelp_annual_monitoring_site",
+        "Shape_Area_1": 77970.0020435695,
+        "siteName": "Meay",
+        "Shape_Length": 2682.71611113157,
+        "Shape_Area": 519394.956755858,
+        "AOI_Area": 77970.0020435695,
+        "nKelp_Sum_2017_Nereo": 0,
+        "nKelp_Sum_2017_Macro": 703.69839803853,
+        "nKelp_Sum_2018_Nereo": 179.086591603258,
+        "nKelp_Sum_2018_Macro": 1790.16930307099,
+        "nKelp_Sum_2019_Nereo": 615.351238126256,
+        "nKelp_Sum_2019_Macro": 2178.07851012903,
+        "nKelp_Sum_2020_Nereo": 0,
+        "nKelp_Sum_2020_Macro": 2280.07523513711,
+        "nKelp_Sum_2021_Nereo": 97.8204400623908,
+        "nKelp_Sum_2021_Macro": 3263.31197512894,
+        "nKelp_Sum_2022_Nereo": 546.26635105925,
+        "nKelp_Sum_2022_Macro": 5676.3133157297,
+        "nKelp_Sum_2023_Nereo": 57.0760637771632,
+        "nKelp_Sum_2023_Macro": 2659.29433890585,
+        "nKelp_Sum_2024_Nereo": 6.1058129064179,
+        "nKelp_Sum_2024_Macro": 3249.07149661312,
+        "nKelp_Sum_2025_Nereo": 778.340890796052,
+        "nKelp_Sum_2025_Macro": 7442.05937772855,
+        "nKelp_Sum_2026_Nereo": 0,
+        "nKelp_Sum_2026_Macro": 5548.10640448869,
+        "nKelp_Sum_2015_Nereo": null,
+        "nKelp_Sum_2015_Macro": null,
+        "nKelp_Sum_2016_Nereo": null,
+        "nKelp_Sum_2016_Macro": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -128.137101261892,
+              51.6665998433754
+            ],
+            [
+              -128.139065978928,
+              51.6687747978037
+            ],
+            [
+              -128.143077510034,
+              51.6688041340585
+            ],
+            [
+              -128.145123941422,
+              51.6666585103255
+            ],
+            [
+              -128.143159023163,
+              51.66448365544
+            ],
+            [
+              -128.139147873841,
+              51.6644543241881
+            ],
+            [
+              -128.137101261892,
+              51.6665998433754
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 3,
+        "GRID_ID": "O-7",
+        "MERGE_SRC": "NorthBeach_kelp_annual_monitoring_site",
+        "Shape_Area_1": 191593.006681963,
+        "siteName": "North_Beach",
+        "Shape_Length": 2682.90176720917,
+        "Shape_Area": 519466.848473644,
+        "AOI_Area": 191593.006681963,
+        "nKelp_Sum_2015_Nereo": 32702.8693637907,
+        "nKelp_Sum_2015_Macro": 0,
+        "nKelp_Sum_2016_Nereo": 23328.2664934415,
+        "nKelp_Sum_2016_Macro": 0,
+        "nKelp_Sum_2017_Nereo": 20116.8299874637,
+        "nKelp_Sum_2017_Macro": 0,
+        "nKelp_Sum_2018_Nereo": 6530.42737371963,
+        "nKelp_Sum_2018_Macro": 0,
+        "nKelp_Sum_2019_Nereo": 5326.83212333706,
+        "nKelp_Sum_2019_Macro": 0,
+        "nKelp_Sum_2020_Nereo": 146.302615327267,
+        "nKelp_Sum_2020_Macro": 0,
+        "nKelp_Sum_2021_Nereo": 1375.18499868523,
+        "nKelp_Sum_2021_Macro": 0,
+        "nKelp_Sum_2022_Nereo": 154.311774997541,
+        "nKelp_Sum_2022_Macro": 0,
+        "nKelp_Sum_2023_Nereo": 1183.53657255743,
+        "nKelp_Sum_2023_Macro": 0,
+        "nKelp_Sum_2024_Nereo": 213.469741512665,
+        "nKelp_Sum_2024_Macro": 0,
+        "nKelp_Sum_2025_Nereo": 7591.62038424108,
+        "nKelp_Sum_2025_Macro": 0,
+        "nKelp_Sum_2026_Nereo": 10411.3429918397,
+        "nKelp_Sum_2026_Macro": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -128.233932418083,
+              51.7978097558594
+            ],
+            [
+              -128.235907433405,
+              51.7999830834181
+            ],
+            [
+              -128.239930694712,
+              51.8000091575752
+            ],
+            [
+              -128.241978553522,
+              51.7978619011168
+            ],
+            [
+              -128.240003335181,
+              51.7956886729898
+            ],
+            [
+              -128.235980459251,
+              51.7956626030011
+            ],
+            [
+              -128.233932418083,
+              51.7978097558594
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 4,
+        "GRID_ID": "B-4",
+        "MERGE_SRC": "Triquetta_kelp_annual_monitoring_sitey",
+        "Shape_Area_1": 148530.958357773,
+        "siteName": "Triquetta",
+        "Shape_Length": 2690.68657634488,
+        "Shape_Area": 522485.846527523,
+        "AOI_Area": 148530.958357773,
+        "nKelp_Sum_2016_Nereo": 23078.4463759821,
+        "nKelp_Sum_2016_Macro": 16739.8911097397,
+        "nKelp_Sum_2018_Nereo": 12317.10874666,
+        "nKelp_Sum_2018_Macro": 13863.8206119638,
+        "nKelp_Sum_2019_Nereo": 20924.6329526938,
+        "nKelp_Sum_2019_Macro": 19170.0969842306,
+        "nKelp_Sum_2020_Nereo": 33863.3133142013,
+        "nKelp_Sum_2020_Macro": 1975.11636727555,
+        "nKelp_Sum_2021_Nereo": 25877.1591179127,
+        "nKelp_Sum_2021_Macro": 23854.4485165801,
+        "nKelp_Sum_2022_Nereo": 14948.8327693478,
+        "nKelp_Sum_2022_Macro": 27186.1095335651,
+        "nKelp_Sum_2023_Nereo": 13533.7380005902,
+        "nKelp_Sum_2023_Macro": 16989.6513733478,
+        "nKelp_Sum_2024_Nereo": 2726.7171174472,
+        "nKelp_Sum_2024_Macro": 22300.9662393052,
+        "nKelp_Sum_2025_Nereo": 6065.01060975983,
+        "nKelp_Sum_2025_Macro": 29661.3869258192,
+        "nKelp_Sum_2026_Nereo": 1306.33426453715,
+        "nKelp_Sum_2026_Macro": 15945.970819905,
+        "nKelp_Sum_2015_Nereo": null,
+        "nKelp_Sum_2015_Macro": null,
+        "nKelp_Sum_2017_Nereo": null,
+        "nKelp_Sum_2017_Macro": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -128.25128762503,
+              51.8040958819757
+            ],
+            [
+              -128.25326375067,
+              51.806268920419
+            ],
+            [
+              -128.257287586,
+              51.8062944038322
+            ],
+            [
+              -128.25933491211,
+              51.8041468445788
+            ],
+            [
+              -128.257358585247,
+              51.801973907153
+            ],
+            [
+              -128.253335133497,
+              51.8019484279634
+            ],
+            [
+              -128.25128762503,
+              51.8040958819757
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 5,
+        "GRID_ID": "A-3",
+        "MERGE_SRC": "Triquet_kelp_annual_monitoring_site",
+        "Shape_Area_1": 102866.911977085,
+        "siteName": "Triquet",
+        "Shape_Length": 2691.06376946908,
+        "Shape_Area": 522632.346793222,
+        "AOI_Area": 102866.911977085,
+        "nKelp_Sum_2016_Nereo": 7.93860636032878,
+        "nKelp_Sum_2016_Macro": 5680.59885088887,
+        "nKelp_Sum_2017_Nereo": 39.0090143468506,
+        "nKelp_Sum_2017_Macro": 13812.1698936429,
+        "nKelp_Sum_2018_Nereo": 68.5323176911398,
+        "nKelp_Sum_2018_Macro": 10220.4581213679,
+        "nKelp_Sum_2019_Nereo": 39.4996989366867,
+        "nKelp_Sum_2019_Macro": 7301.90168092125,
+        "nKelp_Sum_2020_Nereo": 0.828289105032127,
+        "nKelp_Sum_2020_Macro": 5438.04267487285,
+        "nKelp_Sum_2021_Nereo": 112.841612752718,
+        "nKelp_Sum_2021_Macro": 6131.46547024935,
+        "nKelp_Sum_2022_Nereo": 515.576513966632,
+        "nKelp_Sum_2022_Macro": 8046.24009102706,
+        "nKelp_Sum_2023_Nereo": 1696.1429416831,
+        "nKelp_Sum_2023_Macro": 6989.04588106491,
+        "nKelp_Sum_2024_Nereo": 54.8359036107634,
+        "nKelp_Sum_2024_Macro": 6596.50754657051,
+        "nKelp_Sum_2025_Nereo": 162.231503834781,
+        "nKelp_Sum_2025_Macro": 10445.6374770831,
+        "nKelp_Sum_2026_Nereo": 16.1240113466944,
+        "nKelp_Sum_2026_Macro": 5399.0616140553,
+        "nKelp_Sum_2015_Nereo": null,
+        "nKelp_Sum_2015_Macro": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -128.359468910393,
+              52.0840598832028
+            ],
+            [
+              -128.361462510062,
+              52.0862310578936
+            ],
+            [
+              -128.365511569187,
+              52.0862529206399
+            ],
+            [
+              -128.367566638775,
+              52.0841036052918
+            ],
+            [
+              -128.365572836086,
+              52.0819325319057
+            ],
+            [
+              -128.361524167728,
+              52.0819106725634
+            ],
+            [
+              -128.359468910393,
+              52.0840598832028
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 6,
+        "GRID_ID": "B-2",
+        "MERGE_SRC": "Stryker_kelp_annual_monitoring_site",
+        "Shape_Area_1": 35022.5128524985,
+        "siteName": "Stryker",
+        "Shape_Length": 2707.85108272728,
+        "Shape_Area": 529173.256113857,
+        "AOI_Area": 35022.5128524985,
+        "nKelp_Sum_2018_Nereo": 2.77018037554183,
+        "nKelp_Sum_2018_Macro": 5511.82099042713,
+        "nKelp_Sum_2019_Nereo": 1.12875449142484,
+        "nKelp_Sum_2019_Macro": 6552.49371398243,
+        "nKelp_Sum_2020_Nereo": 28.6223891576435,
+        "nKelp_Sum_2020_Macro": 6433.63323334843,
+        "nKelp_Sum_2021_Nereo": 83.7986606110821,
+        "nKelp_Sum_2021_Macro": 8424.07437009409,
+        "nKelp_Sum_2022_Nereo": 5.10626193792984,
+        "nKelp_Sum_2022_Macro": 5729.58452558381,
+        "nKelp_Sum_2023_Nereo": 28.636037823461,
+        "nKelp_Sum_2023_Macro": 7251.12508843926,
+        "nKelp_Sum_2024_Nereo": 0,
+        "nKelp_Sum_2024_Macro": 7108.78161492522,
+        "nKelp_Sum_2025_Nereo": 2.84665139511912,
+        "nKelp_Sum_2025_Macro": 7046.17294406376,
+        "nKelp_Sum_2015_Nereo": null,
+        "nKelp_Sum_2015_Macro": null,
+        "nKelp_Sum_2016_Nereo": null,
+        "nKelp_Sum_2016_Macro": null,
+        "nKelp_Sum_2017_Nereo": null,
+        "nKelp_Sum_2017_Macro": null,
+        "nKelp_Sum_2026_Nereo": null,
+        "nKelp_Sum_2026_Macro": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -128.258784678727,
+              51.9595695472137
+            ],
+            [
+              -128.260767920821,
+              51.9617424302243
+            ],
+            [
+              -128.26480566836,
+              51.9617677094088
+            ],
+            [
+              -128.266859787529,
+              51.9596201013764
+            ],
+            [
+              -128.264876343315,
+              51.9574473203176
+            ],
+            [
+              -128.26083898295,
+              51.9574220447863
+            ],
+            [
+              -128.258784678727,
+              51.9595695472137
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 7,
+        "GRID_ID": "B-1",
+        "MERGE_SRC": "Simonds_kelp_annual_monitoring_site",
+        "Shape_Area_1": 86083.7577333474,
+        "siteName": "Simonds",
+        "Shape_Length": 2700.34127350636,
+        "Shape_Area": 526242.150429083,
+        "AOI_Area": 86083.7577333474,
+        "nKelp_Sum_2017_Nereo": 0,
+        "nKelp_Sum_2017_Macro": 14471.2675904784,
+        "nKelp_Sum_2018_Nereo": 0.752909648907234,
+        "nKelp_Sum_2018_Macro": 9419.09973269315,
+        "nKelp_Sum_2019_Nereo": 49.4297113564269,
+        "nKelp_Sum_2019_Macro": 12879.1974530521,
+        "nKelp_Sum_2020_Nereo": 148.969017907284,
+        "nKelp_Sum_2020_Macro": 13544.5455082517,
+        "nKelp_Sum_2021_Nereo": 2015.97275213045,
+        "nKelp_Sum_2021_Macro": 14954.1916200743,
+        "nKelp_Sum_2022_Nereo": 399.782358954216,
+        "nKelp_Sum_2022_Macro": 15484.2517224167,
+        "nKelp_Sum_2023_Nereo": 4.98412265765705,
+        "nKelp_Sum_2023_Macro": 14281.0614500558,
+        "nKelp_Sum_2024_Nereo": 39.4729275291252,
+        "nKelp_Sum_2024_Macro": 17695.2909500475,
+        "nKelp_Sum_2025_Nereo": 19.9184412673573,
+        "nKelp_Sum_2025_Macro": 20310.3134480627,
+        "nKelp_Sum_2015_Nereo": null,
+        "nKelp_Sum_2015_Macro": null,
+        "nKelp_Sum_2016_Nereo": null,
+        "nKelp_Sum_2016_Macro": null,
+        "nKelp_Sum_2026_Nereo": null,
+        "nKelp_Sum_2026_Macro": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -128.209778561639,
+              51.9025694395636
+            ],
+            [
+              -128.211756946542,
+              51.9047431483901
+            ],
+            [
+              -128.215789535955,
+              51.904770086937
+            ],
+            [
+              -128.217843355087,
+              51.9026233131516
+            ],
+            [
+              -128.215864768063,
+              51.9004497051667
+            ],
+            [
+              -128.211832564028,
+              51.9004227701259
+            ],
+            [
+              -128.209778561639,
+              51.9025694395636
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 8,
+        "GRID_ID": "C-1",
+        "MERGE_SRC": "Golden_kelp_annual_monitoring_site",
+        "Shape_Area_1": 83933.7940283248,
+        "siteName": "Golden",
+        "Shape_Length": 2696.91928513711,
+        "Shape_Area": 524909.235769906,
+        "AOI_Area": 83933.7940283248,
+        "nKelp_Sum_2018_Nereo": 55.3640802212915,
+        "nKelp_Sum_2018_Macro": 1592.85456081544,
+        "nKelp_Sum_2019_Nereo": 13.077598217988,
+        "nKelp_Sum_2019_Macro": 3501.39662945783,
+        "nKelp_Sum_2020_Nereo": 6.86644480297491,
+        "nKelp_Sum_2020_Macro": 5654.04343159564,
+        "nKelp_Sum_2021_Nereo": 0,
+        "nKelp_Sum_2021_Macro": 2549.72071476188,
+        "nKelp_Sum_2022_Nereo": 18.9528920903056,
+        "nKelp_Sum_2022_Macro": 7442.88143734145,
+        "nKelp_Sum_2023_Nereo": 0.140102563193068,
+        "nKelp_Sum_2023_Macro": 5026.15064073599,
+        "nKelp_Sum_2024_Nereo": 0,
+        "nKelp_Sum_2024_Macro": 6277.31594174096,
+        "nKelp_Sum_2025_Nereo": 26.9240629510067,
+        "nKelp_Sum_2025_Macro": 7071.27667366747,
+        "nKelp_Sum_2026_Nereo": 0,
+        "nKelp_Sum_2026_Macro": 6465.54440978115,
+        "nKelp_Sum_2015_Nereo": null,
+        "nKelp_Sum_2015_Macro": null,
+        "nKelp_Sum_2016_Nereo": null,
+        "nKelp_Sum_2016_Macro": null,
+        "nKelp_Sum_2017_Nereo": null,
+        "nKelp_Sum_2017_Macro": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -128.196427987634,
+              51.801578982263
+            ],
+            [
+              -128.198401355446,
+              51.8037529313652
+            ],
+            [
+              -128.202424915892,
+              51.8037802909428
+            ],
+            [
+              -128.20447472225,
+              51.8016336968187
+            ],
+            [
+              -128.202501152317,
+              51.7994598477376
+            ],
+            [
+              -128.19847797635,
+              51.7994324927599
+            ],
+            [
+              -128.196427987634,
+              51.801578982263
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 9,
+        "GRID_ID": "R-1",
+        "MERGE_SRC": "ManleyWomanley_kelp_annual_monitoring_site",
+        "Shape_Area_1": 92788.9535476248,
+        "siteName": "Manley_Womanley",
+        "Shape_Length": 2690.9011617969,
+        "Shape_Area": 522569.188051881,
+        "AOI_Area": 92788.9535476248,
+        "nKelp_Sum_2016_Nereo": 1716.14759500476,
+        "nKelp_Sum_2016_Macro": 12701.3248628528,
+        "nKelp_Sum_2017_Nereo": 459.89531897844,
+        "nKelp_Sum_2017_Macro": 13425.7813560602,
+        "nKelp_Sum_2018_Nereo": 559.666933769715,
+        "nKelp_Sum_2018_Macro": 13396.1977278539,
+        "nKelp_Sum_2019_Nereo": 839.720287435287,
+        "nKelp_Sum_2019_Macro": 12401.7573079726,
+        "nKelp_Sum_2020_Nereo": 316.332942728576,
+        "nKelp_Sum_2020_Macro": 10809.7838609926,
+        "nKelp_Sum_2021_Nereo": 1162.22172826311,
+        "nKelp_Sum_2021_Macro": 11372.929580327,
+        "nKelp_Sum_2022_Nereo": 1922.73487044205,
+        "nKelp_Sum_2022_Macro": 13645.94048696,
+        "nKelp_Sum_2023_Nereo": 522.875618742576,
+        "nKelp_Sum_2023_Macro": 16472.7353558964,
+        "nKelp_Sum_2024_Nereo": 275.675935043089,
+        "nKelp_Sum_2024_Macro": 13881.6570795205,
+        "nKelp_Sum_2025_Nereo": 269.769255424661,
+        "nKelp_Sum_2025_Macro": 21259.9996314098,
+        "nKelp_Sum_2026_Nereo": 64.702273446941,
+        "nKelp_Sum_2026_Macro": 13163.0491406202,
+        "nKelp_Sum_2015_Nereo": null,
+        "nKelp_Sum_2015_Macro": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -128.083542265552,
+              51.6999047790848
+            ],
+            [
+              -128.085505827355,
+              51.7020806116638
+            ],
+            [
+              -128.089520244747,
+              51.7021117908371
+            ],
+            [
+              -128.091570718554,
+              51.6999671326139
+            ],
+            [
+              -128.089606955529,
+              51.6977913994022
+            ],
+            [
+              -128.08559291992,
+              51.6977602250469
+            ],
+            [
+              -128.083542265552,
+              51.6999047790848
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 10,
+        "GRID_ID": "U-1",
+        "MERGE_SRC": "Ratatouille_kelp_annual_monitoring_site",
+        "Shape_Area_1": 101958.65448464,
+        "siteName": "Ratatouille",
+        "Shape_Length": 2684.85125232863,
+        "Shape_Area": 520222.050284703,
+        "AOI_Area": 101958.65448464,
+        "nKelp_Sum_2021_Nereo": 9668.07368257275,
+        "nKelp_Sum_2021_Macro": 0,
+        "nKelp_Sum_2022_Nereo": 4314.71190386779,
+        "nKelp_Sum_2022_Macro": 0,
+        "nKelp_Sum_2023_Nereo": 6708.86293632549,
+        "nKelp_Sum_2023_Macro": 0,
+        "nKelp_Sum_2024_Nereo": 5358.26447567179,
+        "nKelp_Sum_2024_Macro": 0,
+        "nKelp_Sum_2025_Nereo": 25312.9743043429,
+        "nKelp_Sum_2025_Macro": 0,
+        "nKelp_Sum_2026_Nereo": 11954.7634301337,
+        "nKelp_Sum_2026_Macro": 0,
+        "nKelp_Sum_2015_Nereo": null,
+        "nKelp_Sum_2015_Macro": null,
+        "nKelp_Sum_2016_Nereo": null,
+        "nKelp_Sum_2016_Macro": null,
+        "nKelp_Sum_2017_Nereo": null,
+        "nKelp_Sum_2017_Macro": null,
+        "nKelp_Sum_2018_Nereo": null,
+        "nKelp_Sum_2018_Macro": null,
+        "nKelp_Sum_2019_Nereo": null,
+        "nKelp_Sum_2019_Macro": null,
+        "nKelp_Sum_2020_Nereo": null,
+        "nKelp_Sum_2020_Macro": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -128.079376456881,
+              51.7358302885669
+            ],
+            [
+              -128.081341352682,
+              51.7380061839062
+            ],
+            [
+              -128.085358947416,
+              51.7380375202235
+            ],
+            [
+              -128.087411264565,
+              51.735892956409
+            ],
+            [
+              -128.085446167542,
+              51.7337171607117
+            ],
+            [
+              -128.08142895549,
+              51.7336858291873
+            ],
+            [
+              -128.079376456881,
+              51.7358302885669
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 11,
+        "GRID_ID": "V-1",
+        "MERGE_SRC": "Breaker_kelp_annual_monitoring_site",
+        "Shape_Area_1": 53429.6099069665,
+        "siteName": "Breaker",
+        "Shape_Length": 2686.97287692201,
+        "Shape_Area": 521044.559620408,
+        "AOI_Area": 53429.6099069665,
+        "nKelp_Sum_2019_Nereo": 1583.88708737774,
+        "nKelp_Sum_2019_Macro": 0,
+        "nKelp_Sum_2021_Nereo": 1115.45318660596,
+        "nKelp_Sum_2021_Macro": 0,
+        "nKelp_Sum_2022_Nereo": 493.804018939269,
+        "nKelp_Sum_2022_Macro": 0,
+        "nKelp_Sum_2023_Nereo": 7591.35928939402,
+        "nKelp_Sum_2023_Macro": 0,
+        "nKelp_Sum_2024_Nereo": 9736.28696163221,
+        "nKelp_Sum_2024_Macro": 0,
+        "nKelp_Sum_2025_Nereo": 10474.7003044915,
+        "nKelp_Sum_2025_Macro": 0,
+        "nKelp_Sum_2026_Nereo": 5536.32143124402,
+        "nKelp_Sum_2026_Macro": 0,
+        "nKelp_Sum_2015_Nereo": null,
+        "nKelp_Sum_2015_Macro": null,
+        "nKelp_Sum_2016_Nereo": null,
+        "nKelp_Sum_2016_Macro": null,
+        "nKelp_Sum_2017_Nereo": null,
+        "nKelp_Sum_2017_Macro": null,
+        "nKelp_Sum_2018_Nereo": null,
+        "nKelp_Sum_2018_Macro": null,
+        "nKelp_Sum_2020_Nereo": null,
+        "nKelp_Sum_2020_Macro": null
+      }
+    }
+  ]
+}

@@ -87,7 +87,7 @@ export const DATASETS = {
     label: 'Drone',
     popupTitle: 'Drone Survey',
     panelTitle: 'Drone Survey Data',
-    file: 'Drone_kelp_hex_summary20251112-134934.geojson',
+    file: 'Drone_kelp_hex_summary20261215-183326.geojson',
     sourceId: 'drone-hexagons',
     kind: 'species',
     priority: 3,
@@ -95,7 +95,7 @@ export const DATASETS = {
     color: '#059669',
     labelField: 'name',
     fitOnSelect: true,
-    fallbackYears: { firstYear: 2015, lastYear: 2025 },
+    fallbackYears: { firstYear: 2015, lastYear: 2026 },
     fallbackSpecies: ['Macro', 'Nereo'],
   },
 };
